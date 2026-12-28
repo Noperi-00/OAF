@@ -1283,6 +1283,23 @@
     <string name="sys_web_too_big">این فایل برای %1$s خیلی بزرگ است؛ نمایشگر خود OAF می‌تواند بازش کند.</string>
     <string name="sys_web_opened_with">با %1$s باز شده است</string>
     <string name="sys_web_couldnt_open">%1$s نتوانست این فایل را باز کند: %2$s</string>
+    <string name="sys_ftp_log_signed_in">%1$s وارد شد</string>
+    <string name="sys_ftp_log_wrong_password">%1$s: رمز عبور اشتباه</string>
+    <string name="sys_ftp_log_downloaded">%1$s «%2$s» را دانلود کرد</string>
+    <string name="sys_ftp_log_uploaded">%1$s «%2$s» را بارگذاری کرد</string>
+    <string name="sys_ftp_log_deleted">%1$s «%2$s» را حذف کرد</string>
+    <string name="sys_ftp_log_removed">%1$s پوشه‌ی «%2$s» را حذف کرد</string>
+    <string name="sys_not_opendocument_text">این فایل متن OpenDocument نیست</string>
+    <string name="sys_empty_document">سند خالی است</string>
+    <string name="sys_not_word_document">این فایل سند Word نیست</string>
+    <string name="sys_doc_normal_text">متن معمولی</string>
+    <string name="sys_not_opendocument_spreadsheet">این فایل صفحه‌گسترده‌ی OpenDocument نیست</string>
+    <string name="sys_not_spreadsheet">این فایل صفحه‌گسترده نیست</string>
+    <string name="sys_not_powerpoint">این فایل PowerPoint نیست</string>
+    <string name="sys_not_opendocument_presentation">این فایل ارائه‌ی OpenDocument نیست</string>
+    <string name="sys_not_epub_container">این فایل EPUB نیست (بخش اصلی ندارد)</string>
+    <string name="sys_not_epub_package">این فایل EPUB نیست (بسته ندارد)</string>
+    <string name="sys_epub_no_chapters">این EPUB فصل خواندنی ندارد</string>
     <plurals name="sys_saved_files">
         <item quantity="one">%1$d فایل ذخیره شد</item>
         <item quantity="other">%1$d فایل ذخیره شد</item>
@@ -1470,4 +1487,14 @@
         <item quantity="one">%1$d خط</item>
         <item quantity="other">%1$d خط</item>
     </plurals>
+    <string name="core_update_website_answered">وب‌سایت پاسخ %1$d داد</string>
+    <string name="core_update_file_not_readable">فایل به‌روزرسانی خوانا نیست</string>
+    <string name="core_update_storage_unavailable">حافظه در دسترس نیست</string>
+    <string name="sys_fallback_file_name">فایل</string>
+    <string name="sys_scan_file_name_prefix">اسکن</string>
+    <string name="editor_smart_fetching">این ابزار هنوز از خدمات Google Play دریافت می‌شود. یک دقیقه دیگر با وای‌فای دوباره تلاش کنید.</string>
+    <string name="editor_smart_no_subject">سوژه‌ی مشخصی در این تصویر پیدا نشد.</string>
+    <string name="editor_smart_play_services_unavailable">این کار به خدمات Google Play نیاز دارد که در دسترس نیست.</string>
+    <string name="info_font_postscript">PostScript</string>
+    <string name="info_font_sample_text">این یک متن نمونه برای دیدن شکل قلم است</string>
 </resources>

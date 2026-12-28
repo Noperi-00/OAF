@@ -1283,6 +1283,23 @@
     <string name="sys_web_too_big">This file is too big for %1$s; OAF\'s own viewer can open it.</string>
     <string name="sys_web_opened_with">Opened with %1$s</string>
     <string name="sys_web_couldnt_open">%1$s couldn\'t open this file: %2$s</string>
+    <string name="sys_ftp_log_signed_in">%1$s signed in</string>
+    <string name="sys_ftp_log_wrong_password">%1$s: wrong password</string>
+    <string name="sys_ftp_log_downloaded">%1$s downloaded %2$s</string>
+    <string name="sys_ftp_log_uploaded">%1$s uploaded %2$s</string>
+    <string name="sys_ftp_log_deleted">%1$s deleted %2$s</string>
+    <string name="sys_ftp_log_removed">%1$s removed %2$s</string>
+    <string name="sys_not_opendocument_text">Not an OpenDocument text</string>
+    <string name="sys_empty_document">Empty document</string>
+    <string name="sys_not_word_document">Not a Word document</string>
+    <string name="sys_doc_normal_text">Normal text</string>
+    <string name="sys_not_opendocument_spreadsheet">Not an OpenDocument spreadsheet</string>
+    <string name="sys_not_spreadsheet">Not a spreadsheet</string>
+    <string name="sys_not_powerpoint">Not a PowerPoint file</string>
+    <string name="sys_not_opendocument_presentation">Not an OpenDocument presentation</string>
+    <string name="sys_not_epub_container">Not an EPUB (no container)</string>
+    <string name="sys_not_epub_package">Not an EPUB (no package)</string>
+    <string name="sys_epub_no_chapters">This EPUB has no readable chapters</string>
     <plurals name="sys_saved_files">
         <item quantity="one">Saved %1$d file</item>
         <item quantity="other">Saved %1$d files</item>
@@ -1470,4 +1487,14 @@
         <item quantity="one">%1$d line</item>
         <item quantity="other">%1$d lines</item>
     </plurals>
+    <string name="core_update_website_answered">The website answered %1$d</string>
+    <string name="core_update_file_not_readable">The update file is not readable</string>
+    <string name="core_update_storage_unavailable">Storage isn\'t available</string>
+    <string name="sys_fallback_file_name">file</string>
+    <string name="sys_scan_file_name_prefix">Scan</string>
+    <string name="editor_smart_fetching">The tool is still being fetched by Google Play services. Try again in a minute, on Wi-Fi.</string>
+    <string name="editor_smart_no_subject">Couldn\'t find a clear subject in this picture.</string>
+    <string name="editor_smart_play_services_unavailable">This needs Google Play services, which isn\'t available.</string>
+    <string name="info_font_postscript">PostScript</string>
+    <string name="info_font_sample_text">The quick brown fox jumps over the lazy dog</string>
 </resources>
