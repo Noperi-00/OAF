@@ -111,7 +111,7 @@ jobs:
           PY
 
       - name: Build APK (release build type, arm64)
-        run: ./gradlew :app:assembleRelease --stacktrace
+        run: ./gradlew :app:assembleRelease --stacktrace -Dorg.gradle.jvmargs="-Xmx6g -XX:MaxMetaspaceSize=1g" --no-daemon
 
       # The release build is unsigned without upstream's keystore. Sign it with the
       # fork's stable test key (.github/oaf-fa.p12, password "android", alias
